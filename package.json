@@ -1,5 +1,5 @@
 {
-  "name": "my-app",
+  "name": "nft_battle_arena",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,6 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@mysten/dapp-kit": "^1.0.1",
+    "@mysten/sui.js": "^0.54.1",
+    "@tanstack/react-query": "^5.90.20",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
