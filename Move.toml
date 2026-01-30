@@ -1,0 +1,11 @@
+[package]
+name = "hero_adventure"
+edition = "2024"
+
+[addresses]
+hero_adventure = "0x0"
+
+[dependencies]
+
+# Read more about the package management system options:
+# https://docs.sui.io/guides/developer/sui-101/move-package-management
